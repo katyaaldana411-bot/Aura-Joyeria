@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Joyería - Tienda Oficial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .filtros { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .btn-filtro { padding: 8px 20px; border: 1px solid #b5838d; background: transparent; cursor: pointer; border-radius: 20px; transition: 0.3s; color: #b5838d; font-family: 'Plus Jakarta Sans', sans-serif; }
+        .btn-filtro.active, .btn-filtro:hover { background: #b5838d; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">✨ Aura</div>
+        <ul class="nav-links">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#significado">Significado</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="nav-botones">
+            <button class="btn-nav" id="btn-login">👤 Iniciar Sesión</button>
+            <button class="btn-nav" id="btn-ver-carrito">🛒 Carrito (<span id="contador-carrito">0</span>)</button>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <h1>Aura Joyería</h1>
+        <p>Accesorios con alma, cuarzos y piedras naturales</p>
+        <p id="usuario-saludo" style="margin-top: 15px; font-weight: 600; color: #b5838d;"></p>
+    </header>
+
+    <main id="productos">
+        <h2>Nuestra Colección Holística</h2>
+        
+        <div class="filtros">
+            <button class="btn-filtro active" data-filtro="todos">Todos</button>
+            <button class="btn-filtro" data-filtro="collar">Collares</button>
+            <button class="btn-filtro" data-filtro="pulsera">Pulseras</button>
+            <button class="btn-filtro" data-filtro="anillo">Anillos</button>
+            <button class="btn-filtro" data-filtro="aretes">Aretes</button>
+            <button class="btn-filtro" data-filtro="dije">Dijes</button>
+        </div>
+
+        <div class="productos-contenedor">
+            <!-- PRODUCTOS ORIGINALES -->
+            <div class="producto-tarjeta" data-categoria="collar" data-id="1" data-nombre="Collar de Cuarzo Rosa" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/cuarzo-rosa.jpg.jpg" alt="Cuarzo Rosa"></div>
+                <h3>Collar de Cuarzo Rosa</h3>
+                <p class="descripcion">Piedra del amor incondicional, la paz infinita y la armonía interior.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="2" data-nombre="Pulsera de Amatista" data-precio="120">
+                <div class="foto-contenedor"><img src="imagenes/amatista-pulsera.jpg.jpg" alt="Amatista"></div>
+                <h3>Pulsera de Amatista</h3>
+                <p class="descripcion">Piedra de la tranquilidad espiritual. Ideal para calmar el estrés diario.</p>
+                <p class="precio">$120.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="3" data-nombre="Dije Ojo de Tigre" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/ojo-tigre.jpg.jpg" alt="Ojo de Tigre"></div>
+                <h3>Dije Ojo de Tigre</h3>
+                <p class="descripcion">Amuleto ancestral de protección, fuerza mental y buena fortuna.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="4" data-nombre="Anillo de Jade Verde" data-precio="190">
+                <div class="foto-contenedor"><img src="imagenes/jade.jpg.jpg" alt="Anillo Jade"></div>
+                <h3>Anillo de Jade Verde</h3>
+                <p class="descripcion">Atrae la prosperidad, la buena salud y la sabiduría ancestral.</p>
+                <p class="precio">$190.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="5" data-nombre="Collar Lapislázuli" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/lapislázuli,jpg.jpg" alt="Lapislázuli"></div>
+                <h3>Collar Lapislázuli</h3>
+                <p class="descripcion">Piedra del juego místico de la verdad, potencia la intuición y claridad mental.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="6" data-nombre="Pulsera de Obsidiana" data-precio="130">
+                <div class="foto-contenedor"><img src="imagenes/obsidiana.jpg.jpg" alt="Obsidiana"></div>
+                <h3>Pulsera de Obsidiana</h3>
+                <p class="descripcion">Escudo protector contra las energías negativas y las malas vibras.</p>
+                <p class="precio">$130.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="7" data-nombre="Aretes de Turquesa" data-precio="175">
+                <div class="foto-contenedor"><img src="imagenes/turquesa.jpg.jpg" alt="Turquesa"></div>
+                <h3>Aretes de Turquesa</h3>
+                <p class="descripcion">Símbolo de frescura, sanación del alma y amuleto para viajeros.</p>
+                <p class="precio">$175.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="8" data-nombre="Dije Cuarzo Ahumado" data-precio="155">
+                <div class="foto-contenedor"><img src="imagenes/ahumado.jpg.jpg" alt="Cuarzo Ahumado"></div>
+                <h3>Dije Cuarzo Ahumado</h3>
+                <p class="descripcion">Excelente para canalizar energías y mantener los pies en la tierra.</p>
+                <p class="precio">$155.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="9" data-nombre="Pulsera de Citrino" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/citrino.jpg" alt="Citrino"></div>
+                <h3>Pulsera de Citrino</h3>
+                <p class="descripcion">La piedra del éxito, la abundancia y la energía solar positiva.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="10" data-nombre="Collar de Fluorita" data-precio="180">
+                <div class="foto-contenedor"><img src="imagenes/fluorita.jpg.jpg" alt="Fluorita"></div>
+                <h3>Collar de Fluorita</h3>
+                <p class="descripcion">Limpia y estabiliza el aura, ideal para la concentración al estudiar.</p>
+                <p class="precio">$180.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="11" data-nombre="Anillo de Ópalo Místico" data-precio="210">
+                <div class="foto-contenedor"><img src="imagenes/opalo.jpg.jpg" alt="Ópalo"></div>
+                <h3>Anillo de Ópalo Místico</h3>
+                <p class="descripcion">Despierta la creatividad, el amor apasionado y la espontaneidad.</p>
+                <p class="precio">$210.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="12" data-nombre="Pulsera de Malaquita" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/malaquita.jpg.jpg" alt="Malaquita"></div>
+                <h3>Pulsera de Malaquita</h3>
+                <p class="descripcion">Piedra importante de protección que absorbs las energías negativas.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="13" data-nombre="Collar de Cornalina" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/coralina,jpg.jpg" alt="Cornalina"></div>
+                <h3>Collar de Cornalina</h3>
+                <p class="descripcion">Aporta vitalidad, motivación y estimula la creatividad positiva.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="14" data-nombre="Aretes Piedra de la Luna" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/luna.jpg.jpg" alt="Piedra Luna"></div>
+                <h3>Aretes Piedra de la Luna</h3>
+                <p class="descripcion">Conectada con la intuición, los nuevos ciclos y el equilibrio emocional.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="15" data-nombre="Dije de Pirita Dorada" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/pirita,jpg.jpg" alt="Pirita"></div>
+                <h3>Dije de Pirita Dorada</h3>
+                <p class="descripcion">El imán del dinero y la abundancia. Excelente para los negocios.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="16" data-nombre="Pulsera Jaspe Rojo" data-precio="125">
+                <div class="foto-contenedor"><img src="imagenes/jase.jpg.jpg" alt="Jaspe Rojo"></div>
+                <h3>Pulsera Jaspe Rojo</h3>
+                <p class="descripcion">Aporta fuerza vital, valentía y enraíza la energía del cuerpo.</p>
+                <p class="precio">$125.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="17" data-nombre="Collar de Ágata Natural" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/agata.jpg.jpg" alt="Ágata"></div>
+                <h3>Collar de Ágata Natural</h3>
+                <p class="descripcion">Piedra del equilibrio físico, emocional e intelectual.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="18" data-nombre="Anillo Turmalina Negra" data-precio="220">
+                <div class="foto-contenedor"><img src="imagenes/turmalina.jpg.jpg" alt="Turmalina"></div>
+                <h3>Anillo Turmalina Negra</h3>
+                <p class="descripcion">La protectora más poderosa contra cualquier ataque energético.</p>
+                <p class="precio">$220.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="19" data-nombre="Pulsera de Sodalita" data-precio="135">
+                <div class="foto-contenedor"><img src="imagenes/sodalita.jpg.jpg" alt="Sodalita"></div>
+                <h3>Pulsera de Sodalita</h3>
+                <p class="descripcion">Fomenta el pensamiento racional, la objetividad y la paz mental.</p>
+                <p class="precio">$135.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="20" data-nombre="Collar Ojo de Gato" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/gato.jpg.jpg" alt="Ojo de Gato"></div>
+                <h3>Collar Ojo de Gato</h3>
+                <p class="descripcion">Estimula la intuición, disipa la energía negativa y aporta confianza.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="21" data-nombre="Aretes Cuarzo Cristal" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/cristal.jpg.jpg" alt="Cuarzo Cristal"></div>
+                <h3>Aretes Cuarzo Cristal</h3>
+                <p class="descripcion">El sanador supremo, amplifica la energía de tus intenciones.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="22" data-nombre="Dije de Rodocrosita" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/rodacrosita.jpg.jpg" alt="Rodocrosita"></div>
+                <h3>Dije de Rodocrosita</h3>
+                <p class="descripcion">Representa el amor desinteresado y la compasión hacia uno mismo.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="23" data-nombre="Pulsera de Aventurina" data-precio="130">
+                <div class="foto-contenedor"><img src="imagenes/aventurina.jpg.jpg" alt="Aventurina"></div>
+                <h3>Pulsera de Aventurina</h3>
+                <p class="descripcion">Piedra del consuelo, optimismo y excelente imán de la buena suerte.</p>
+                <p class="precio">$130.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+
+            <!-- NUEVOS COLLARES (20 productos) -->
+            <div class="producto-tarjeta" data-categoria="collar" data-id="24" data-nombre="Collar de Larimar Místico" data-precio="195">
+                <div class="foto-contenedor"><img src="imagenes/collar-larimar.jpg" alt="Larimar"></div>
+                <h3>Collar de Larimar Místico</h3>
+                <p class="descripcion">Conecta con la energía del océano y la paz del cielo azul.</p>
+                <p class="precio">$195.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="25" data-nombre="Collar Gargantilla Granate" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/collar-granate.jpg" alt="Granate"></div>
+                <h3>Collar Gargantilla Granate</h3>
+                <p class="descripcion">Piedra de la pasión, revitaliza la energía y despierta el fuego interno.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="26" data-nombre="Collar Sagrado de Cianita" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/collar-cianita.jpg" alt="Cianita"></div>
+                <h3>Collar Sagrado de Cianita</h3>
+                <p class="descripcion">Excelente para la alineación instantánea de todos los chakras.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="27" data-nombre="Collar de Prehnita Ángel" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/collar-prehnita.jpg" alt="Prehnita"></div>
+                <h3>Collar de Prehnita Ángel</h3>
+                <p class="descripcion">Considerada la piedra del amor incondicional y sanadora de terapeutas.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="28" data-nombre="Collar Celestial de Celestina" data-precio="210">
+                <div class="foto-contenedor"><img src="imagenes/collar-celestina.jpg" alt="Celestina"></div>
+                <h3>Collar Celestial de Celestina</h3>
+                <p class="descripcion">Eleva la conciencia y fomenta la comunicación con reinos superiores.</p>
+                <p class="precio">$210.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="29" data-nombre="Collar de Peridoto Vibrante" data-precio="175">
+                <div class="foto-contenedor"><img src="imagenes/collar-peridoto.jpg" alt="Peridoto"></div>
+                <h3>Collar de Peridoto Vibrante</h3>
+                <p class="descripcion">Piedra protectora del aura que disipa patrones antiguos nocivos.</p>
+                <p class="precio">$175.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="30" data-nombre="Collar de Kunzita Rosa" data-precio="230">
+                <div class="foto-contenedor"><img src="imagenes/" alt="Kunzita"></div>
+                <h3>Collar de Kunzita Rosa</h3>
+                <p class="descripcion">Una piedra extremadamente espiritual que irradia paz profunda.</p>
+                <p class="precio">$230.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="31" data-nombre="Collar de Amazonita Pura" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/collar-amazonita.jpg" alt="Amazonita"></div>
+                <h3>Collar de Amazonita Pura</h3>
+                <p class="descripcion">Poderoso filtro contra el estrés electromagnético y celular.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="32" data-nombre="Collar de Lepidolita Morada" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/collar-lepidolita.jpg" alt="Lepidolita"></div>
+                <h3>Collar de Lepidolita Morada</h3>
+                <p class="descripcion">Insustituible para disipar la negatividad e insistir en el autocuidado.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="33" data-nombre="Collar Amuleto de Turmalina Verde" data-precio="240">
+                <div class="foto-contenedor"><img src="imagenes/collar-turmalina-verde.jpg" alt="Turmalina Verde"></div>
+                <h3>Collar Amuleto de Turmalina Verde</h3>
+                <p class="descripcion">Fomenta la compasión, la ternura y abre las puertas de la prosperidad.</p>
+                <p class="precio">$240.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="34" data-nombre="Collar de Calcedonia Azul" data-precio="180">
+                <div class="foto-contenedor"><img src="imagenes/collar-calcedonia.jpg" alt="Calcedonia"></div>
+                <h3>Collar de Calcedonia Azul</h3>
+                <p class="descripcion">Piedra sagrada que promueve la hermandad, estabilidad y buena voluntad.</p>
+                <p class="precio">$180.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="35" data-nombre="Collar de Unakita Armonía" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/collar-unakita.jpg" alt="Unakita"></div>
+                <h3>Collar de Unakita Armonía</h3>
+                <p class="descripcion">Piedra de la visión que equilibra las emociones con la espiritualidad.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="36" data-nombre="Collar de Hematita Espejo" data-precio="135">
+                <div class="foto-contenedor"><img src="imagenes/collar-hematita.jpg" alt="Hematita"></div>
+                <h3>Collar de Hematita Espejo</h3>
+                <p class="descripcion">Eficaz para asentar la mente y protegernos durante meditaciones.</p>
+                <p class="precio">$135.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="37" data-nombre="Collar de Charoíta Imperial" data-precio="260">
+                <div class="foto-contenedor"><img src="imagenes/collar-charoita.jpg" alt="Charoíta"></div>
+                <h3>Collar de Charoíta Imperial</h3>
+                <p class="descripcion">Piedra de transformación que transmuta el miedo en pura fortaleza.</p>
+                <p class="precio">$260.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="38" data-nombre="Collar de Crisocola Indigo" data-precio="190">
+                <div class="foto-contenedor"><img src="imagenes/collar-crisocola.jpg" alt="Crisocola"></div>
+                <h3>Collar de Crisocola Indigo</h3>
+                <p class="descripcion">Piedra tranquila que ayuda a la meditación y comunicación clara.</p>
+                <p class="precio">$190.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="39" data-nombre="Collar de Sugilita Chamánica" data-precio="285">
+                <div class="foto-contenedor"><img src="imagenes/collar-sugilita.jpg" alt="Sugilita"></div>
+                <h3>Collar de Sugilita Chamánica</h3>
+                <p class="descripcion">Una de las piedras principales del rayo violeta de la protección.</p>
+                <p class="precio">$285.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="40" data-nombre="Collar de Heliotropo Vital" data-precio="155">
+                <div class="foto-contenedor"><img src="imagenes/collar-heliotropo.jpg" alt="Heliotropo"></div>
+                <h3>Collar de Heliotropo Vital</h3>
+                <p class="descripcion">Piedra de sangre que aporta misticismo, purificación y dinamismo.</p>
+                <p class="precio">$155.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="41" data-nombre="Collar de Obsidiana Nevada" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/collar-nevada.jpg" alt="Obsidiana Nevada"></div>
+                <h3>Collar de Obsidiana Nevada</h3>
+                <p class="descripcion">Valiosa para valorar tanto los errores como los éxitos con calma.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="42" data-nombre="Collar de Pirita del Sol" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/collar-pirita.jpg" alt="Pirita"></div>
+                <h3>Collar de Pirita del Sol</h3>
+                <p class="descripcion">Bloquea fugas de energía del aura y fomenta las metas laborales.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="collar" data-id="43" data-nombre="Collar Dueto Ópalo de Fuego" data-precio="270">
+                <div class="foto-contenedor"><img src="imagenes/collar-opalo-fuego.jpg" alt="Ópalo de Fuego"></div>
+                <h3>Collar Dueto Ópalo de Fuego</h3>
+                <p class="descripcion">Potenciador del poder personal, despierta la energía creativa interna.</p>
+                <p class="precio">$270.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+
+            <!-- NUEVAS PULSERAS (20 productos) -->
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="44" data-nombre="Pulsera de Rodonita Alma" data-precio="125">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-rodonita.jpg" alt="Rodonita"></div>
+                <h3>Pulsera de Rodonita Alma</h3>
+                <p class="descripcion">Equilibradora emocional que cura las heridas del pasado afectivo.</p>
+                <p class="precio">$125.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="45" data-nombre="Pulsera de Ojo de Halcón" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-halcon.jpg" alt="Ojo de Halcón"></div>
+                <h3>Pulsera de Ojo de Halcón</h3>
+                <p class="descripcion">Excelente piedra para enraizar la energía y disipar bloqueos viciosos.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="46" data-nombre="Pulsera Turquesa Africana" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-turquesa-af.jpg" alt="Turquesa Africana"></div>
+                <h3>Pulsera Turquesa Africana</h3>
+                <p class="descripcion">La piedra de la evolución, abre la mente a cambios necesarios.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="47" data-nombre="Pulsera de Cuarzo Rutilado" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-rutilado.jpg" alt="Cuarzo Rutilado"></div>
+                <h3>Pulsera de Cuarzo Rutilado</h3>
+                <p class="descripcion">Contiene hilos de rutilo que limpian y energizan el campo áurico.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="48" data-nombre="Pulsera de Dumortierita" data-precio="130">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-dumortierita.jpg" alt="Dumortierita"></div>
+                <h3>Pulsera de Dumortierita</h3>
+                <p class="descripcion">Potencia el control sobre tu propia vida y estimula la paciencia.</p>
+                <p class="precio">$130.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="49" data-nombre="Pulsera de Ágata Botswana" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-botswana.jpg" alt="Ágata Botswana"></div>
+                <h3>Pulsera de Ágata Botswana</h3>
+                <p class="descripcion">Excelente para creadores, ayuda a ver la solución global a los retos.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="50" data-nombre="Pulsera de Broncita Escudo" data-precio="135">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-broncita.jpg" alt="Broncita"></div>
+                <h3>Pulsera de Broncita Escudo</h3>
+                <p class="descripcion">Devuelve los malos deseos e intenciones a su lugar de origen.</p>
+                <p class="precio">$135.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="51" data-nombre="Pulsera de Angelita Mística" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-angelita.jpg" alt="Angelita"></div>
+                <h3>Pulsera de Angelita Mística</h3>
+                <p class="descripcion">Representa la paz consciente profunda y promueve la compasión divina.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="52" data-nombre="Pulsera de Ágata de Fuego" data-precio="155">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-agata-fuego.jpg" alt="Ágata de Fuego"></div>
+                <h3>Pulsera de Ágata de Fuego</h3>
+                <p class="descripcion">Profunda energía protectora que erige un escudo contra envidias.</p>
+                <p class="precio">$155.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="53" data-nombre="Pulsera de Cuarzo Turmalinado" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-turmalinado.jpg" alt="Cuarzo Turmalinado"></div>
+                <h3>Pulsera de Cuarzo Turmalinado</h3>
+                <p class="descripcion">Une la fuerza del cuarzo cristal con la protección de la turmalina.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="54" data-nombre="Pulsera de Obsidiana Caoba" data-precio="125">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-caoba.jpg" alt="Obsidiana Caoba"></div>
+                <h3>Pulsera de Obsidiana Caoba</h3>
+                <p class="descripcion">Tiene una vibración más suave que la negra, ideal para el crecimiento.</p>
+                <p class="precio">$125.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="55" data-nombre="Pulsera de Lepidolita Zen" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-lepidolita.jpg" alt="Lepidolita"></div>
+                <h3>Pulsera de Lepidolita Zen</h3>
+                <p class="descripcion">Perfecta para llevar todo el día si sufres de ansiedad recurrente.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="56" data-nombre="Pulsera de Ágata Musgosa" data-precio="130">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-musgosa.jpg" alt="Ágata Musgosa"></div>
+                <h3>Pulsera de Ágata Musgosa</h3>
+                <p class="descripcion">Piedra del optimismo conectada íntimamente con los ciclos naturales.</p>
+                <p class="precio">$130.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="57" data-nombre="Pulsera de Serpentina Sanadora" data-precio="135">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-serpentina.jpg" alt="Serpentina"></div>
+                <h3>Pulsera de Serpentina Sanadora</h3>
+                <p class="descripcion">Ayuda a la limpieza espiritual y a recuperar recuerdos antiguos.</p>
+                <p class="precio">$135.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="58" data-nombre="Pulsera de Piedra de Sangre" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-sangre.jpg" alt="Piedra de Sangre"></div>
+                <h3>Pulsera de Piedra de Sangre</h3>
+                <p class="descripcion">Aumenta la fuerza de voluntad y repele las influencias externas deshonestas.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="59" data-nombre="Pulsera de Larimar del Mar" data-precio="210">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-larimar.jpg" alt="Larimar"></div>
+                <h3>Pulsera de Larimar del Mar</h3>
+                <p class="descripcion">Sana traumas del corazón y restaura la frescura jovial del alma.</p>
+                <p class="precio">$210.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="60" data-nombre="Pulsera Amatista Chevron" data-precio="130">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-chevron.jpg" alt="Amatista Chevron"></div>
+                <h3>Pulsera Amatista Chevron</h3>
+                <p class="descripcion">Combina el cuarzo blanco y la amatista para disipar miedos ocultos.</p>
+                <p class="precio">$130.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="61" data-nombre="Pulsera de Labradorita Aurora" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-labradorita.jpg" alt="Labradorita"></div>
+                <h3>Pulsera de Labradorita Aurora</h3>
+                <p class="descripcion">Estimula los dones psíquicos y disipa las inseguridades.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="62" data-nombre="Pulsera de Ópalo Verde" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-opalo-verde.jpg" alt="Ópalo Verde"></div>
+                <h3>Pulsera de Ópalo Verde</h3>
+                <p class="descripcion">Rejuvenece el corazón emocional y provee desahojo espiritual.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="pulsera" data-id="63" data-nombre="Pulsera de Jaspe Paisaje" data-precio="120">
+                <div class="foto-contenedor"><img src="imagenes/pulsera-paisaje.jpg" alt="Jaspe Paisaje"></div>
+                <h3>Pulsera de Jaspe Paisaje</h3>
+                <p class="descripcion">Piedra de la conciencia global, estimula la conexión ecológica profunda.</p>
+                <p class="precio">$120.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+
+            <!-- NUEVOS ANILLOS (20 productos) -->
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="64" data-nombre="Anillo de Labradorita Destello" data-precio="195">
+                <div class="foto-contenedor"><img src="imagenes/anillo-labradorita.jpg" alt="Labradorita"></div>
+                <h3>Anillo de Labradorita Destello</h3>
+                <p class="descripcion">Muestra reflejos mágicos que cambian según tu vibración áurica.</p>
+                <p class="precio">$195.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="65" data-nombre="Anillo de Pirita Abundancia" data-precio="175">
+                <div class="foto-contenedor"><img src="imagenes/anillo-pirita.jpg" alt="Pirita"></div>
+                <h3>Anillo de Pirita Abundancia</h3>
+                <p class="descripcion">Diseño rústico que funciona como un potente imán financiero.</p>
+                <p class="precio">$175.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="66" data-nombre="Anillo de Amatista Sagrada" data-precio="180">
+                <div class="foto-contenedor"><img src="imagenes/anillo-amatista.jpg" alt="Amatista"></div>
+                <h3>Anillo de Amatista Sagrada</h3>
+                <p class="descripcion">Colocado en tu mano para recordar siempre la paz mental.</p>
+                <p class="precio">$180.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="67" data-nombre="Anillo de Cuarzo Ahumado" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/anillo-ahumado.jpg" alt="Cuarzo Ahumado"></div>
+                <h3>Anillo de Cuarzo Ahumado</h3>
+                <p class="descripcion">Excelente escudo para disipar el miedo al fracaso diario.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="68" data-nombre="Anillo de Cornalina Fuego" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/anillo-cornalina.jpg" alt="Cornalina"></div>
+                <h3>Anillo de Cornalina Fuego</h3>
+                <p class="descripcion">Despierta el empuje, la motivación y la autoconfianza.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="69" data-nombre="Anillo de Lapislázuli Real" data-precio="200">
+                <div class="foto-contenedor"><img src="imagenes/anillo-lapis.jpg" alt="Lapislázuli"></div>
+                <h3>Anillo de Lapislázuli Real</h3>
+                <p class="descripcion">Simboliza la sabiduría de antiguos reyes y la verdad absoluta.</p>
+                <p class="precio">$200.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="70" data-nombre="Anillo de Malaquita Esmeralda" data-precio="225">
+                <div class="foto-contenedor"><img src="imagenes/anillo-malaquita.jpg" alt="Malaquita"></div>
+                <h3>Anillo de Malaquita Esmeralda</h3>
+                <p class="descripcion">Llama al equilibrio del chakra corazón con hermosas vetas.</p>
+                <p class="precio">$225.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="71" data-nombre="Anillo Sodalita de la Verdad" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/anillo-sodalita.jpg" alt="Sodalita"></div>
+                <h3>Anillo Sodalita de la Verdad</h3>
+                <p class="descripcion">Ideal para mantener la mente lógica durante exámenes o juntas.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="72" data-nombre="Anillo de Citrino Solar" data-precio="210">
+                <div class="foto-contenedor"><img src="imagenes/anillo-citrino.jpg" alt="Citrino"></div>
+                <h3>Anillo de Citrino Solar</h3>
+                <p class="descripcion">Atrae felicidad pura, optimismo y calidez a quien lo porta.</p>
+                <p class="precio">$210.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="73" data-nombre="Anillo Crisoprasa Divina" data-precio="240">
+                <div class="foto-contenedor"><img src="imagenes/anillo-crisoprasa.jpg" alt="Crisoprasa"></div>
+                <h3>Anillo Crisoprasa Divina</h3>
+                <p class="descripcion">Otorga gracia divina y previene juicios apresurados hacia otros.</p>
+                <p class="precio">$240.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="74" data-nombre="Anillo Ojo de Tigre Dorado" data-precio="180">
+                <div class="foto-contenedor"><img src="imagenes/anillo-ojo-tigre.jpg" alt="Ojo de Tigre"></div>
+                <h3>Anillo Ojo de Tigre Dorado</h3>
+                <p class="descripcion">Una ventana hacia tu fuerza de voluntad e integridad mística.</p>
+                <p class="precio">$180.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="75" data-nombre="Anillo de Aventurina Verde" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/anillo-aventurina.jpg" alt="Aventurina"></div>
+                <h3>Anillo de Aventurina Verde</h3>
+                <p class="descripcion">Amuleto para atraer la suerte en rifas, juegos y nuevos proyectos.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="76" data-nombre="Anillo de Rodonita Rosa" data-precio="175">
+                <div class="foto-contenedor"><img src="imagenes/anillo-rodonita.jpg" alt="Rodonita"></div>
+                <h3>Anillo de Rodonita Rosa</h3>
+                <p class="descripcion">Asiste en el perdón propio y equilibra las emociones extremas.</p>
+                <p class="precio">$175.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="77" data-nombre="Anillo de Jaspe Rojo Tierra" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/anillo-jaspe.jpg" alt="Jaspe Rojo"></div>
+                <h3>Anillo de Jaspe Rojo Tierra</h3>
+                <p class="descripcion">Alineación constante con las fuerzas telúricas básicas.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="78" data-nombre="Anillo Fluorita Arcoíris" data-precio="190">
+                <div class="foto-contenedor"><img src="imagenes/anillo-fluorita.jpg" alt="Fluorita"></div>
+                <h3>Anillo Fluorita Arcoíris</h3>
+                <p class="descripcion">Presenta bandas moradas y verdes que ordenan el caos mental.</p>
+                <p class="precio">$190.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="79" data-nombre="Anillo de Cianita Azul" data-precio="215">
+                <div class="foto-contenedor"><img src="imagenes/anillo-cianita.jpg" alt="Cianita"></div>
+                <h3>Anillo de Cianita Azul</h3>
+                <p class="descripcion">Espada de San Miguel que corta cordones energéticos dañinos.</p>
+                <p class="precio">$215.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="80" data-nombre="Anillo Obsidiana Dorada" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/anillo-obsidiana-dorada.jpg" alt="Obsidiana Dorada"></div>
+                <h3>Anillo Obsidiana Dorada</h3>
+                <p class="descripcion">Lava volcánica con destellos dorados que revela el futuro claro.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="81" data-nombre="Anillo Granate del Deseo" data-precio="220">
+                <div class="foto-contenedor"><img src="imagenes/anillo-granate.jpg" alt="Granate"></div>
+                <h3>Anillo Granate del Deseo</h3>
+                <p class="descripcion">Alimenta los impulsos creativos e incrementa la libido espiritual.</p>
+                <p class="precio">$220.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="82" data-nombre="Anillo de Prehnita Mística" data-precio="190">
+                <div class="foto-contenedor"><img src="imagenes/anillo-prehnita.jpg" alt="Prehnita"></div>
+                <h3>Anillo de Prehnita Mística</h3>
+                <p class="descripcion">Incrementa la intuición y te prepara ante eventos futuros.</p>
+                <p class="precio">$190.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="anillo" data-id="83" data-nombre="Anillo Larimar del Sol" data-precio="250">
+                <div class="foto-contenedor"><img src="imagenes/anillo-larimar.jpg" alt="Larimar"></div>
+                <h3>Anillo Larimar del Sol</h3>
+                <p class="descripcion">La gema del Caribe, promueve una actitud relajada y pacífica.</p>
+                <p class="precio">$250.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+
+            <!-- NUEVOS ARETES (20 productos) -->
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="84" data-nombre="Aretes de Amatista Luna" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/aretes-amatista.jpg" alt="Amatista"></div>
+                <h3>Aretes de Amatista Luna</h3>
+                <p class="descripcion">Cuelgan sutilmente irradiando paz mental a tu campo energético.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="85" data-nombre="Aretes de Cuarzo Rosa Corazón" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/aretes-cuarzo-rosa.jpg" alt="Cuarzo Rosa"></div>
+                <h3>Aretes de Cuarzo Rosa Corazón</h3>
+                <p class="descripcion">Atrae pensamientos cariñosos y una autoestima inquebrantable.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="86" data-nombre="Aretes Lapislázuli Estrella" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/aretes-lapislazuli.jpg" alt="Lapislázuli"></div>
+                <h3>Aretes Lapislázuli Estrella</h3>
+                <p class="descripcion">Activan la escucha interna clara y la sabiduría superior.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="87" data-nombre="Aretes de Malaquita Gota" data-precio="195">
+                <div class="foto-contenedor"><img src="imagenes/aretes-malaquita.jpg" alt="Malaquita"></div>
+                <h3>Aretes de Malaquita Gota</h3>
+                <p class="descripcion">Filtros de protección total cerca de tus centros superiores.</p>
+                <p class="precio">$195.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="88" data-nombre="Aretes de Citrino Destellos" data-precio="180">
+                <div class="foto-contenedor"><img src="imagenes/aretes-citrino.jpg" alt="Citrino"></div>
+                <h3>Aretes de Citrino Destellos</h3>
+                <p class="descripcion">Inyectan optimismo puro y alegría dorada a tu día a día.</p>
+                <p class="precio">$180.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="89" data-nombre="Aretes Ojo de Tigre Esferas" data-precio="155">
+                <div class="foto-contenedor"><img src="imagenes/aretes-ojo-tigre.jpg" alt="Ojo de Tigre"></div>
+                <h3>Aretes Ojo de Tigre Esferas</h3>
+                <p class="descripcion">Equilibran los hemisferios cerebrales y repelen envidias.</p>
+                <p class="precio">$155.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="90" data-nombre="Aretes de Fluorita Claridad" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/aretes-fluorita.jpg" alt="Fluorita"></div>
+                <h3>Aretes de Fluorita Claridad</h3>
+                <p class="descripcion">Disuelven ideas fijas e incrementan la agilidad en los estudios.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="91" data-nombre="Aretes de Obsidiana Espejos" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/aretes-obsidiana.jpg" alt="Obsidiana"></div>
+                <h3>Aretes de Obsidiana Espejos</h3>
+                <p class="descripcion">Cortan de tajo cualquier chisme o energía negativa ambiental.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="92" data-nombre="Aretes de Ópalo Rosado" data-precio="210">
+                <div class="foto-contenedor"><img src="imagenes/aretes-opalo.jpg" alt="Ópalo Rosado"></div>
+                <h3>Aretes de Ópalo Rosado</h3>
+                <p class="descripcion">Despiertan la ternura y la sanación de memorias sensibles.</p>
+                <p class="precio">$210.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="93" data-nombre="Aretes Cornalina Sagrada" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/aretes-cornalina.jpg" alt="Cornalina"></div>
+                <h3>Aretes Cornalina Sagrada</h3>
+                <p class="descripcion">Otorga el valor necesario para hablar en público firmemente.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="94" data-nombre="Aretes Aventurina de Suerte" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/aretes-aventurina.jpg" alt="Aventurina"></div>
+                <h3>Aretes Aventurina de Suerte</h3>
+                <p class="descripcion">Atraen oportunidades positivas y calman emociones erráticas.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="95" data-nombre="Aretes de Jade Fortuna" data-precio="190">
+                <div class="foto-contenedor"><img src="imagenes/aretes-jade.jpg" alt="Jade"></div>
+                <h3>Aretes de Jade Fortuna</h3>
+                <p class="descripcion">Simbolizan la abundancia y la pureza del alma ancestral.</p>
+                <p class="precio">$190.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="96" data-nombre="Aretes Sodalita del Mar" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/aretes-sodalita.jpg" alt="Sodalita"></div>
+                <h3>Aretes Sodalita del Mar</h3>
+                <p class="descripcion">Promueven el idealismo y la fidelidad a tus propios principios.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="97" data-nombre="Aretes de Pirita Sol" data-precio="165">
+                <div class="foto-contenedor"><img src="imagenes/aretes-pirita.jpg" alt="Pirita"></div>
+                <h3>Aretes de Pirita Sol</h3>
+                <p class="descripcion">Ayudan a conectar con tu brillo personal sin miedos ocultos.</p>
+                <p class="precio">$165.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="98" data-nombre="Aretes Cuarzo Ahumado" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/aretes-ahumado.jpg" alt="Cuarzo Ahumado"></div>
+                <h3>Aretes Cuarzo Ahumado</h3>
+                <p class="descripcion">Enraízan las energías espirituales dispersas de manera sutil.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="99" data-nombre="Aretes de Jaspe Rojo" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/aretes-jaspe.jpg" alt="Jaspe Rojo"></div>
+                <h3>Aretes de Jaspe Rojo</h3>
+                <p class="descripcion">Aportan resistencia física y limpian el entorno personal.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="100" data-nombre="Aretes Unakita Divina" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/aretes-unakita.jpg" alt="Unakita"></div>
+                <h3>Aretes Unakita Divina</h3>
+                <p class="descripcion">Fomentan un renacimiento espiritual libre de ataduras del pasado.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="101" data-nombre="Aretes Labradorita Magia" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/aretes-labradorita.jpg" alt="Labradorita"></div>
+                <h3>Aretes Labradorita Magia</h3>
+                <p class="descripcion">Crea barreras místicas contra las proyecciones negativas ajenas.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="102" data-nombre="Aretes Larimar Divinos" data-precio="220">
+                <div class="foto-contenedor"><img src="imagenes/aretes-larimar.jpg" alt="Larimar"></div>
+                <h3>Aretes Larimar Divinos</h3>
+                <p class="descripcion">Manifiestan la calma de aguas pacíficas en el plano mental.</p>
+                <p class="precio">$220.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="aretes" data-id="103" data-nombre="Aretes Granate de Fuego" data-precio="175">
+                <div class="foto-contenedor"><img src="imagenes/aretes-granate.jpg" alt="Granate"></div>
+                <h3>Aretes Granate de Fuego</h3>
+                <p class="descripcion">Despiertan el carisma y la fuerza interna en momentos duros.</p>
+                <p class="precio">$175.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+
+            <!-- NUEVOS DIJES (20 productos) -->
+            <div class="producto-tarjeta" data-categoria="dije" data-id="104" data-nombre="Dije de Turmalina Sandía" data-precio="290">
+                <div class="foto-contenedor"><img src="imagenes/sandia.jpg" alt="Turmalina Sandía"></div>
+                <h3>Dije de Turmalina Sandía</h3>
+                <p class="descripcion">Superactivador del chakra del corazón, vincula el yo con el amor cósmico.</p>
+                <p class="precio">$290.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="105" data-nombre="Dije Árbol de la Vida Amatista" data-precio="180">
+                <div class="foto-contenedor"><img src="imagenes/arbol.jpg" alt="Árbol de la Vida"></div>
+                <h3>Dije Árbol de la Vida Amatista</h3>
+                <p class="descripcion">Símbolo ancestral de crecimiento espiritual con hojas de amatista.</p>
+                <p class="precio">$180.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="106" data-nombre="Dije de Larimar Sagrado" data-precio="240">
+                <div class="foto-contenedor"><img src="imagenes/Larimar.jpg" alt="Larimar"></div>
+                <h3>Dije de Larimar Sagrado</h3>
+                <p class="descripcion">Irradia paz, amor y fomenta la tranquilidad en momentos de crisis.</p>
+                <p class="precio">$240.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="107" data-nombre="Dije de Moldavita Cósmica" data-precio="350">
+                <div class="foto-contenedor"><img src="imagenes/Moldavite pendant.jpg" alt="Moldavita"></div>
+                <h3>Dije de Moldavita Cósmica</h3>
+                <p class="descripcion">Piedra de origen meteórico con una inmensa frecuencia de transformación.</p>
+                <p class="precio">$350.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="108" data-nombre="Dije de Cianita Espada" data-precio="190">
+                <div class="foto-contenedor"><img src="imagenes/espada.png" alt="Cianita"></div>
+                <h3>Dije de Cianita Espada</h3>
+                <p class="descripcion">Corta ataduras psíquicas negativas de manera inmediata.</p>
+                <p class="precio">$190.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="109" data-nombre="Dije de Celestina Ángel" data-precio="210">
+                <div class="foto-contenedor"><img src="imagenes/celestina.png" alt="Celestina"></div>
+                <h3>Dije de Celestina Ángel</h3>
+                <p class="descripcion">Fomenta la paz mental, la pureza del corazón y atrae la fortuna.</p>
+                <p class="precio">$210.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="110" data-nombre="Dije de Cuarzo Rutilado" data-precio="195">
+                <div class="foto-contenedor"><img src="imagenes/ritulado.png" alt="Cuarzo Rutilado"></div>
+                <h3>Dije de Cuarzo Rutilado</h3>
+                <p class="descripcion">Integra la energía espiritual y potencia la curación del aura.</p>
+                <p class="precio">$195.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="111" data-nombre="Dije de Danburita Pura" data-precio="260">
+                <div class="foto-contenedor"><img src="imagenes/Danburita.png" alt="Danburita"></div>
+                <h3>Dije de Danburita Pura</h3>
+                <p class="descripcion">Piedra muy espiritual con una vibración sumamente pura y dulce.</p>
+                <p class="precio">$260.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="112" data-nombre="Dije de Crisoprasa Verde" data-precio="185">
+                <div class="foto-contenedor"><img src="imagenes/Crisoprasa.jpg" alt="Crisoprasa"></div>
+                <h3>Dije de Crisoprasa Verde</h3>
+                <p class="descripcion">Otorga fidelidad en los negocios y en las relaciones personales.</p>
+                <p class="precio">$185.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="113" data-nombre="Dije de Kunzita Sanación" data-precio="230">
+                <div class="foto-contenedor"><img src="imagenes/Kunzite Sterling Silver Pendant - Etsy.jpg" alt="Kunzita"></div>
+                <h3>Dije de Kunzita Sanación</h3>
+                <p class="descripcion">Desbloquea los nudos sentimentales crónicos del pasado afectivo.</p>
+                <p class="precio">$230.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="114" data-nombre="Dije de Sugilita Violeta" data-precio="295">
+                <div class="foto-contenedor"><img src="imagenes/Sugilit.jpg" alt="Sugilita"></div>
+                <h3>Dije de Sugilita Violeta</h3>
+                <p class="descripcion">Protección espiritual superior contra agresiones del bajo astral.</p>
+                <p class="precio">$295.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="115" data-nombre="Dije de Charoíta del Alma" data-precio="245">
+                <div class="foto-contenedor"><img src="imagenes/Charoíta.jpg" alt="Charoíta"></div>
+                <h3>Dije de Charoíta del Alma</h3>
+                <p class="descripcion">Estimula la visión intuitiva y ayuda a procesar grandes cambios.</p>
+                <p class="precio">$245.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="116" data-nombre="Dije de Lepidolita Zen" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/Lepidolite.jpg" alt="Lepidolita"></div>
+                <h3>Dije de Lepidolita Zen</h3>
+                <p class="descripcion">Calmante natural para estados de hipersensibilidad emocional.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="117" data-nombre="Dije de Prehnita Ángel" data-precio="175">
+                <div class="foto-contenedor"><img src="imagenes/angel.jpg" alt="Prehnita"></div>
+                <h3>Dije de Prehnita Ángel</h3>
+                <p class="descripcion">Crea un ambiente de armonía absoluta en tu espacio personal.</p>
+                <p class="precio">$175.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="118" data-nombre="Dije Obsidiana Arcoíris" data-precio="170">
+                <div class="foto-contenedor"><img src="imagenes/arcoiris.jpg" alt="Obsidiana Arcoíris"></div>
+                <h3>Dije Obsidiana Arcoíris</h3>
+                <p class="descripcion">Absorbe el estrés del aura y corta hilos antiguos de apego.</p>
+                <p class="precio">$170.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="119" data-nombre="Dije Ágata Musgosa" data-precio="150">
+                <div class="foto-contenedor"><img src="imagenes/musgosa.jpg" alt="Ágata Musgosa"></div>
+                <h3>Dije Ágata Musgosa</h3>
+                <p class="descripcion">Conecta con duendes y espíritus de la naturaleza protectora.</p>
+                <p class="precio">$150.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="120" data-nombre="Dije Hematita Escudo" data-precio="140">
+                <div class="foto-contenedor"><img src="imagenes/hematita.jpg" alt="Hematita"></div>
+                <h3>Dije Hematita Escudo</h3>
+                <p class="descripcion">Protección magnética terrestre que frena pensamientos caóticos.</p>
+                <p class="precio">$140.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="121" data-nombre="Dije de Amazonita Río" data-precio="155">
+                <div class="foto-contenedor"><img src="imagenes/Amazonita.jpg" alt="Amazonita"></div>
+                <h3>Dije de Amazonita Río</h3>
+                <p class="descripcion">Alinea el cuerpo físico con el etérico para fluir sin miedos.</p>
+                <p class="precio">$155.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="122" data-nombre="Dije de Unakita Visión" data-precio="145">
+                <div class="foto-contenedor"><img src="imagenes/Unakita_Visión.jpg.jpg" alt="Unakita"></div>
+                <h3>Dije de Unakita Visión</h3>
+                <p class="descripcion">Integra los tres cuerpos superiores para desatar la intuición pura.</p>
+                <p class="precio">$145.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+            <div class="producto-tarjeta" data-categoria="dije" data-id="123" data-nombre="Dije Ojo de Halcón Feroz" data-precio="160">
+                <div class="foto-contenedor"><img src="imagenes/Jaspe_Paisaje.jpg.jpg" alt="Ojo de Halcón"></div>
+                <h3>Dije Ojo de Halcón Feroz</h3>
+                <p class="descripcion">Fomenta una perspectiva elevada sobre problemas complejos del día.</p>
+                <p class="precio">$160.00 MXN</p>
+                <button class="btn-comprar interactive-add">Agregar al carrito</button>
+            </div>
+
+        </div>
+    </main>
+
+    <section id="significado" class="info-section">
+        <h2>El Poder de las Piedras</h2>
+        <div class="contenido-significado">
+            <p>En Aura creemos que los cuarzos y las piedras naturales actúan como canales de energía pura de la Tierra. Cada pieza es única y conecta de forma directa con tus intenciones, ayudándote a equilibrar tus emociones, proteger tu entorno y elevar tu vibración todos los días.</p>
+        </div>
+    </section>
+
+    <section id="nosotros" class="info-section" style="background-color: #f7ede2;">
+        <h2>Nuestra Identidad</h2>
+        <div class="nosotros-contenedor">
+            <div class="nosotros-bloque">
+                <h3>✨ Misión</h3>
+                <p>Conectar a las personas con la energía protectora de la Tierra a través de joyería artesanal con un propósito místico, ofreciendo cuarzos y piedras naturales auténticas que potencien el bienestar y el equilibrio en su día a día.</p>
+            </div>
+            <div class="nosotros-bloque">
+                <h3>🔮 Visión</h3>
+                <p>Ser la marca líder de joyería holística favorita de la comunidad joven en México, reconocida por nuestra autenticidad, diseños con alma, transparencia ecológica y por crear un espacio de sanación accesible para todos.</p>
+            </div>
+            <div class="nosotros-bloque">
+                <h3>💎 Valores</h3>
+                <ul>
+                    <li><strong>Autenticidad:</strong> Minerales 100% naturales.</li>
+                    <li><strong>Armonía:</strong> Pasión por el bienestar espiritual.</li>
+                    <li><strong>Empatía:</strong> Conexión real con las necesidades de nuestro equipo y clientes.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="info-section">
+        <h2>Contacto</h2>
+        <p style="text-align: center; margin-bottom: 20px;">¿Tienes alguna duda o quieres un design personalizado? Escríbenos.</p>
+        <form class="formulario-contacto" id="form-contacto-empresa">
+            <input type="text" id="contacto-nombre" placeholder="Tu Nombre" required>
+            <input type="email" id="contacto-email" placeholder="Tu Correo Electrónico" required>
+            <textarea id="contacto-mensaje" placeholder="¿En qué podemos ayudarte? (Tu observación)" rows="4" required></textarea>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <div id="modal-login" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal" id="cerrar-login">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <button type="button" id="btn-google-login" class="btn-google">
+                <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png" alt="Google" style="width: 18px; height: 18px; margin-right: 10px;">
+                <span>Continuar con Google</span>
+            </button>
+            <div class="divisor-login">— O USA TU CUENTA LOCAL —</div>
+            <form id="form-login">
+                <input type="email" id="login-usuario" placeholder="Ingresa tu correo real" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit">Ingresar a Aura</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modal-carrito" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal" id="cerrar-carrito">&times;</span>
+            <h2>Tu Carrito de Compras</h2>
+            <div id="elementos-carrito">
+                <p style="color: #7d6d6b;">Tu carrito está completamente vacío.</p>
+            </div>
+            <hr style="margin: 15px 0; border: 0; border-top: 1px dashed #e5d9d5;">
+            <div class="carrito-total">
+                <h3>Total a pagar: <span id="total-dinero">$0.00</span> MXN</h3>
+            </div>
+            <button id="btn-proceder-pago" class="btn-pagar" style="display: none; margin-top: 15px;">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <div id="modal-envio" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal" id="cerrar-envio">&times;</span>
+            <h2>Datos de Envío y Pago</h2>
+            <p style="margin-bottom: 15px; text-align: left;">Tu total final es: $<strong><span id="total-final-envio">0.00</span></strong> MXN</p>
+            <form id="form-envio">
+                <input type="text" id="envio-nombre" placeholder="Nombre completo de quien recibe" required>
+                <input type="text" id="envio-direccion" placeholder="Dirección Completa (Calle, Número, Colonia)" required>
+                <input type="text" id="envio-cp" placeholder="Código Postal (5 dígitos)" required>
+                <input type="text" id="envio-alcaldia" placeholder="Alcaldía o Municipio" required>
+                <div class="metodos-pago">
+                    <label class="titulo-pago">Selecciona tu Método de Pago:</label>
+                    <label class="opcion-pago"><input type="radio" id="pago-tarjeta" name="metodo_pago" value="tarjeta" checked> <span>💳 Tarjeta de Crédito / Débito (Visa, Mastercard, AMEX)</span></label>
+                    <label class="opcion-pago"><input type="radio" id="pago-oxxo" name="metodo_pago" value="oxxo"> <span>🏪 Efectivo en Tiendas OXXO</span></label>
+                    <label class="opcion-pago"><input type="radio" id="pago-spei" name="metodo_pago" value="spei"> <span>🏦 Transferencia Interbancaria (SPEI)</span></label>
+                </div>
+                <div id="campos-tarjeta-bloque" style="background-color: #fcf8f5; padding: 15px; border-radius: 12px; border: 1px dashed #b5838d; margin-bottom: 15px; display: flex; flex-direction: column; gap: 10px;">
+                    <label style="font-size: 0.85rem; font-weight: 600; color: #b5838d; text-align: left; display: block;">Datos de la Tarjeta Bancaria:</label>
+                    <input type="text" id="tarjeta-numero" placeholder="Número de Tarjeta (16 dígitos)" maxlength="16">
+                    <div style="display: flex; gap: 10px;">
+                        <input type="text" id="tarjeta-fecha" placeholder="MM/AA" maxlength="5" style="width: 50%;">
+                        <input type="text" id="tarjeta-cvv" placeholder="CVV (3 dígitos)" maxlength="3" style="width: 50%;">
+                    </div>
+                </div>
+                <button type="submit" class="btn-pagar">Finalizar Compra ✨</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <div style="margin-bottom: 15px;">
+            <a href="https://www.instagram.com/aura.joyamx/" target="_blank" style="text-decoration: none; background-color: #b5838d; color: white; padding: 10px 20px; border-radius: 20px; font-weight: bold; font-family: 'Plus Jakarta Sans', sans-serif;">
+                ✨ Síguenos en Instagram: @aura.joyamx
+            </a>
+        </div>
+        <p>&copy; 2026 Aura Joyería - Boutique de Joyería Holística</p>
+    </footer>
+
+    <script>
+        // Lógica de los filtros de categoría
+        document.querySelectorAll('.btn-filtro').forEach(boton => {
+            boton.addEventListener('click', () => {
+                const categoria = boton.getAttribute('data-filtro');
+                document.querySelectorAll('.btn-filtro').forEach(b => b.classList.remove('active'));
+                boton.classList.add('active');
+
+                document.querySelectorAll('.producto-tarjeta').forEach(tarjeta => {
+                    if (categoria === 'todos' || tarjeta.getAttribute('data-categoria') === categoria) {
+                        tarjeta.style.display = 'block';
+                    } else {
+                        tarjeta.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+    <a href="https://wa.me/525523193738?text=Hola%20Aura%20Joyer%C3%ADa!%20Me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20sobre%20sus%20cuarzos." 
+   target="_blank" 
+   class="btn-whatsapp-flotante">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Aura">
+</a>
+</body>
+</html>

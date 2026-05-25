@@ -1,0 +1,444 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffaf6;
+    color: #523939;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(82, 57, 57, 0.05);
+}
+
+.nav-logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #b5838d;
+    font-family: 'Playfair Display', serif;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #7d6d6b;
+    font-weight: 400;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #b5838d;
+    font-weight: 600;
+}
+
+.nav-botones {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-nav {
+    background-color: #f7ede2;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: #523939;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-nav:hover {
+    background-color: #f5cac3;
+}
+
+/* --- ENCABEZADO --- */
+header {
+    background: linear-gradient(135deg, #f7ede2 0%, #f5cac3 100%);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    color: #523939;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #7d6d6b;
+}
+
+/* --- SECCIONES --- */
+.info-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.info-section h2, main h2 {
+    font-size: 2.2rem;
+    color: #523939;
+    margin-bottom: 30px;
+}
+
+/* --- NOSOTROS GRID --- */
+.nosotros-contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.nosotros-bloque {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(82, 57, 57, 0.03);
+    text-align: left;
+}
+
+.nosotros-bloque h3 {
+    color: #b5838d;
+    margin-bottom: 10px;
+}
+
+/* --- PRODUCTOS GRID --- */
+main {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.productos-contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.producto-tarjeta {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(82, 57, 57, 0.03);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.producto-tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.foto-contenedor {
+    width: 100%;
+    height: 240px;
+    background-color: #fbf8f5;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.precio {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #b5838d;
+    margin-bottom: 15px;
+}
+
+/* Se agregó #form-registro button para heredar el estilo de tus botones */
+.btn-comprar, .btn-pagar, .formulario-contacto button, #form-login button, #form-registro button {
+    background-color: #523939;
+    color: #ffffff;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-comprar:hover, .btn-pagar:hover, .formulario-contacto button:hover, #form-login button:hover {
+    background-color: #7d6d6b;
+}
+
+/* --- FORMULARIOS --- */
+.formulario-contacto {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Se agregó #form-registro input para heredar tus inputs redondeados */
+.formulario-contacto input, .formulario-contacto textarea, #form-login input, #form-envio input, #form-registro input {
+    width: 100%;
+    padding: 12px 18px;
+    border: 1px solid #e5d9d5;
+    border-radius: 25px;
+    background-color: #fffcfb;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+#form-envio input {
+    margin-bottom: 12px;
+}
+
+/* --- MODALES --- */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 200; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(82, 57, 57, 0.4); 
+    backdrop-filter: blur(4px);
+}
+
+.modal-contenido {
+    background-color: #ffffff;
+    margin: 4vh auto;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    max-height: 88vh; 
+    overflow-y: auto;   
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+.cerrar-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #7d6d6b;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- BOTÓN GOOGLE --- */
+.btn-google {
+    background-color: #ffffff;
+    color: #523939;
+    border: 1px solid #e5d9d5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0;
+    width: 100%;
+    height: 48px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-google:hover {
+    background-color: #fffaf6;
+}
+
+.divisor-login {
+    margin: 20px 0;
+    color: #a39592;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+#form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* --- SECCIÓN MÉTODOS DE PAGO ALINEADA --- */
+.metodos-pago {
+    text-align: left;
+    margin: 15px 0;
+    background-color: #fffcfb;
+    padding: 15px;
+    border-radius: 14px;
+    border: 1px solid #e5d9d5;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%; 
+    box-sizing: border-box;
+}
+
+.titulo-pago {
+    font-weight: 600; 
+    color: #523939; 
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.opcion-pago {
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: #523939;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.opcion-pago input[type="radio"] {
+    margin: 0 !important;
+    width: 18px !important;
+    height: 18px !important;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.opcion-pago span {
+    line-height: 1.3;
+    display: block;
+    text-align: left;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #523939;
+    color: #fffcfb;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.creditos {
+    font-size: 0.8rem;
+    color: #b5838d;
+}
+
+/* =======================================================
+   ESTILOS NUEVOS EXTRA: DISEÑO DE PESTAÑAS Y REGISTRO
+   ======================================================= */
+.pestanas-login {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f7ede2;
+}
+
+.pestanas-login button {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.pestanas-login button:hover {
+    color: #b5838d !important;
+}
+
+#form-registro {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Modificación de color exclusiva para diferenciar el botón de registro */
+#form-registro button[type="submit"] {
+    background-color: #b5838d;
+    color: #ffffff;
+}
+
+#form-registro button[type="submit"]:hover {
+    background-color: #a26e78;
+}
+/* --- BOTÓN FLOTANTE DE WHATSAPP --- */
+.btn-whatsapp-flotante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(82, 57, 57, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.btn-whatsapp-flotante:hover {
+    transform: scale(1.1);
+}
+
+.btn-whatsapp-flotante img {
+    width: 34px;
+    height: 34px;
+}
+/* --- SECCIÓN DE SUGERENCIAS --- */
+.seccion-sugerencias {
+    background-color: #fffaf6;
+    padding: 60px 5%;
+    text-align: center;
+    border-top: 1px solid #f7ede2;
+}
+
+.seccion-sugerencias p {
+    color: #7d6d6b;
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+.contenedor-sugerencias {
+    max-width: 500px;
+    margin: 0 auto;
+}
